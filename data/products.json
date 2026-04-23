@@ -1,0 +1,92 @@
+[
+  {
+    "id": "P001",
+    "name": "iPhone 15 Pro 256GB",
+    "category": "electronics",
+    "price": 8999,
+    "stock": 50,
+    "rating": 4.8,
+    "description": "苹果最新旗舰手机，A17 Pro芯片，钛金属边框，4800万像素主摄"
+  },
+  {
+    "id": "P002",
+    "name": "MacBook Air M3",
+    "category": "electronics",
+    "price": 9499,
+    "stock": 30,
+    "rating": 4.9,
+    "description": "搭载M3芯片的轻薄笔记本，续航超18小时，15.3英寸Liquid视网膜屏"
+  },
+  {
+    "id": "P003",
+    "name": "小米14 Ultra",
+    "category": "electronics",
+    "price": 6499,
+    "stock": 100,
+    "rating": 4.7,
+    "description": "小米影像旗舰，徕卡四摄，骁龙8 Gen3，卫星通信"
+  },
+  {
+    "id": "P004",
+    "name": "华为Mate 60 Pro",
+    "category": "electronics",
+    "price": 6999,
+    "stock": 20,
+    "rating": 4.8,
+    "description": "华为旗舰，麒麟9000S芯片，卫星通话，昆仑玻璃"
+  },
+  {
+    "id": "P005",
+    "name": "AirPods Pro 2",
+    "category": "electronics",
+    "price": 1799,
+    "stock": 200,
+    "rating": 4.6,
+    "description": "苹果主动降噪耳机，支持空间音频，USB-C充电"
+  },
+  {
+    "id": "P006",
+    "name": "优衣库联名T恤",
+    "category": "clothing",
+    "price": 99,
+    "stock": 500,
+    "rating": 4.5,
+    "description": "UT联名款，纯棉材质，舒适透气，多色可选"
+  },
+  {
+    "id": "P007",
+    "name": "三只松鼠坚果礼盒",
+    "category": "food",
+    "price": 168,
+    "stock": 300,
+    "rating": 4.7,
+    "description": "精选坚果组合，含夏威夷果、巴旦木、腰果等，送礼佳品"
+  },
+  {
+    "id": "P008",
+    "name": "戴森V15吸尘器",
+    "category": "home",
+    "price": 5490,
+    "stock": 40,
+    "rating": 4.9,
+    "description": "激光探测灰尘，强力吸尘，续航60分钟，智能显示屏"
+  },
+  {
+    "id": "P009",
+    "name": "戴森吹风机HD08",
+    "category": "home",
+    "price": 3190,
+    "stock": 60,
+    "rating": 4.8,
+    "description": "智能温控，快速干发，护发模式，多款风嘴"
+  },
+  {
+    "id": "P010",
+    "name": "索尼WH-1000XM5耳机",
+    "category": "electronics",
+    "price": 2699,
+    "stock": 80,
+    "rating": 4.9,
+    "description": "业界顶级降噪，30小时续航，舒适佩戴，支持LDAC"
+  }
+]

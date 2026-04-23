@@ -1,0 +1,27 @@
+{
+  "SF1234567890": {
+    "courier": "顺丰速运",
+    "status": "shipping",
+    "origin": "深圳",
+    "destination": "武汉"
+  },
+  "YT9876543210": {
+    "courier": "圆通速递",
+    "status": "delivered",
+    "delivered_at": "2026-04-21 15:30:00",
+    "origin": "杭州",
+    "destination": "武汉"
+  },
+  "JD1112223334": {
+    "courier": "京东物流",
+    "status": "shipping",
+    "origin": "北京",
+    "destination": "武汉"
+  },
+  "ZT5556667778": {
+    "courier": "中通快递",
+    "status": "shipping",
+    "origin": "上海",
+    "destination": "武汉"
+  }
+}
